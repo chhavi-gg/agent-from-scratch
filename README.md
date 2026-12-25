@@ -1,16 +1,8 @@
 # Agent From Scratch
 
-![A question goes round a loop of model and tools until there is an answer](docs/cover.jpg)
+![A question goes to the model, which uses tools in a loop until it knows enough](docs/cover.jpg)
 
 An AI agent is a model, some tools and a loop. Frameworks hide that. Here the loop is one short file, in plain Python, with nothing to install.
-
-```mermaid
-flowchart LR
-    Q[Question] --> M[Model]
-    M -- needs something --> T[Your tool runs]
-    T -- result --> M
-    M -- knows enough --> A[Answer]
-```
 
 ## Run it
 
