@@ -4,6 +4,14 @@
 
 An AI agent is a model, some tools and a loop. Frameworks hide that. Here the loop is one short file, in plain Python, with nothing to install.
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | People who have called a model once and want to know what an agent really is |
+| **Know first** | Simple Python: functions, lists and loops |
+| **Why it matters** | Frameworks change often. The loop underneath them stays much the same |
+| **At the end** | You can read any agent framework and find the loop in it |
+| **Time and cost** | About 2 hours, free with the practice model |
+
 ## Run it
 
 ```bash
@@ -45,6 +53,20 @@ python run.py "How many people fit in the room? Save that as a note."
 ## Make it yours
 
 Write a function in `tools.py`, add it to the list, and describe it clearly. The description is all the model sees.
+
+## Three ideas to try
+
+- **Easy:** Add a tool that tells today's date.
+- **Medium:** Add a tool that reads a list only you have, such as your timetable.
+- **Harder:** Add a tool that changes something, make it ask first, and write down three ways it could go wrong.
+
+## Where this is used at work
+
+AI engineers spend a lot of time here: giving a model tools, limiting its steps and reading what it did when it goes wrong.
+
+## Next step
+
+Try ten different jobs in [Ten AI Agent Projects](https://github.com/chhavi-gg/ten-agent-projects), or see the whole route in [the AI path](https://github.com/chhavi-gg/agentic-ai-learning-path).
 
 ## Check your changes
 
